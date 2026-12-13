@@ -1,8 +1,9 @@
 import os
 
 ENTRY = (
-    "No manual, no refund policy, and mine came pre-installed with "
-    "anxiety and a back that files complaints when I sneeze. ★★☆☆☆"
+    "Stunning graphics, dreadful battery: eight hours charging nightly, "
+    "eyes leak during emotional updates, and the knees were clearly a "
+    "limited-time part. ★★☆☆☆"
 )
 
 
