@@ -1,3 +1,5 @@
+"""One-line review of being human: graphics, battery, knees."""
+
 import os
 
 ENTRY = (
